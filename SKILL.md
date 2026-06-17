@@ -169,15 +169,24 @@ If 6+ answers are "no" — keep iterating.
 | File | Read when |
 |---|---|
 | `aesthetics.md` | At the start of a project — to pick the style direction |
+| `minimal-ui-patterns.md` | When `aesthetics.md` §1 (Refined Minimal) is right but you need a specific Linear / Stripe / Vercel sub-style |
+| `editorial-patterns.md` | When `aesthetics.md` §2 (Editorial) is right but you need a specific Pentagram / Bloomberg BW / NYT Mag sub-style |
+| `brutalist-patterns.md` | When `aesthetics.md` §4 (Brutalist / Raw) is right but you need a specific Bandcamp / Working Format sub-style |
+| `product-ui-patterns.md` | When building product chrome (sidebar, command palette, list items, modals) — code-first Linear-style components |
 | `typography.md` | When setting up type scale, choosing fonts, or headlines look weak |
 | `color.md` | When building the palette, choosing accent, or contrast feels off |
 | `anti-patterns.md` | When output feels generic; for full rejection catalog with fixes |
 | `components.md` | When building buttons, forms, cards, navigation, footer |
 | `motion.md` | When adding animations, transitions, scroll effects |
 | `content.md` | When writing copy, microcopy, error messages, CTAs |
+| `code-style.md` | **When writing code** — naming, comments, error handling, anti-slop patterns for code |
 | `checklist.md` | Before declaring a page done — final QA |
 
-**Default load:** `aesthetics.md` + `typography.md` + `color.md` + `checklist.md`.
+**Default load:** `aesthetics.md` + `typography.md` + `color.md` + `code-style.md` + `checklist.md`.
+**B2B SaaS load:** replace `aesthetics.md` §1 with `minimal-ui-patterns.md` + add `product-ui-patterns.md` for chrome.
+**Editorial load:** replace `aesthetics.md` §2 with `editorial-patterns.md`.
+**Brutalist load:** replace `aesthetics.md` §4 with `brutalist-patterns.md`.
+**Code-heavy load:** add `code-style.md` (always recommended when agent writes code).
 
 ---
 
