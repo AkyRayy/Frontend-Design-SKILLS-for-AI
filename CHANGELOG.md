@@ -11,6 +11,21 @@ All notable changes to this skill are documented here. Format follows [Keep a Ch
 - `brutalist-patterns.md` — 5 brutalist sub-styles (Bandcamp, Working Format, Bloomberg BW covers, Brutalist Websites gallery, Slam Jam)
 - `product-ui-patterns.md` — code-first deep-dive into 10 Linear-style product UI components
 - Russian translations for `README.md`
+- `layout.md` — container system, spacing scale, grids and asymmetric splits, composition patterns, responsive strategy (mobile-first, 480/768/1024)
+- `accessibility.md` — semantics, keyboard contracts, focus design, forms, ARIA minimalism, announcements, 15-minute testing protocol
+- `performance.md` — budgets (LCP/INP/CLS, page weight), font loading, images, CSS/JS restraint, third-party costs, measuring
+- `imagery.md` — the no-stock decision tree, CSS/SVG art direction vocabulary, photo art direction, icon systems, favicon & og-image
+- `examples/example-swiss.html` — Swiss-style museum exhibition site (zero JavaScript) + `assets/screenshot-swiss.svg`
+
+### Changed
+- `SKILL.md` — added Agent Skills YAML frontmatter (`name`, `description`) for auto-discovery in Claude Code / claude.ai; process Steps 5–10 now reference `layout.md`, `accessibility.md`, `performance.md`, `imagery.md`; sub-skill table extended to 17 files; Quality Bar extended to 10 questions (accessibility + speed)
+- `README.md` / `README.en.md` — accurate counts (18 files, 7,842 lines), new file table rows, Example 6, layout/a11y/perf steps, updated loading strategies
+- Release notes (`release/`) — updated stale counts
+
+### Fixed
+- Mixed-language title in `brutalist-patterns.md` (English heading now consistent)
+- `README.md` no longer marks `README.en.md` as "in progress" — the English version is complete
+
 
 ## [1.0.0] — 2026-04-15
 

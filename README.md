@@ -3,15 +3,15 @@
 > Модульный скилл для ИИ-агентов, создающих веб-сайты и интерфейсы. Результат, который читается как работа старшего дизайнера — не как вывод LLM.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Files](https://img.shields.io/badge/files-14-blue.svg)](#-что-внутри)
-[![Lines](https://img.shields.io/badge/lines-6_060-blue.svg)](#-что-внутри)
+[![Files](https://img.shields.io/badge/files-18-blue.svg)](#-что-внутри)
+[![Lines](https://img.shields.io/badge/lines-7_842-blue.svg)](#-что-внутри)
 [![Sub-styles](https://img.shields.io/badge/sub--styles-22-green.svg)](#-что-внутри)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![No slop](https://img.shields.io/badge/no-purple--blue--gradient-purple.svg)](anti-patterns.md)
 
-**2 757 строк. 14 файлов. Ноль фиолетово-синих градиентов.**
+**7 842 строки. 18 файлов. Ноль фиолетово-синих градиентов.**
 
-[English version →](README.en.md) *(в процессе)*
+[English version →](README.en.md)
 
 ---
 
@@ -50,12 +50,12 @@
 ## ✨ Решение
 
 ```
-2 757 строк · 14 файлов · 22 подстиля · 0 фиолетово-синих градиентов
+7 842 строки · 18 файлов · 22 подстиля · 0 фиолетово-синих градиентов
 ```
 
 | Файл | Строк | Что внутри |
 |---|---:|---|
-| **[SKILL.md](SKILL.md)** | 195 | Ядро: принципы, процесс, идентичность |
+| **[SKILL.md](SKILL.md)** | 212 | Ядро: принципы, процесс, идентичность. Agent Skills frontmatter |
 | **[aesthetics.md](aesthetics.md)** | 320 | 7 высокоуровневых эстетик |
 | **[minimal-ui-patterns.md](minimal-ui-patterns.md)** | 924 | 11 подстилей SaaS (Linear, Stripe, Vercel, ...) |
 | **[editorial-patterns.md](editorial-patterns.md)** | 476 | 6 editorial подстилей (Pentagram, NYT Mag, ...) |
@@ -63,18 +63,22 @@
 | **[product-ui-patterns.md](product-ui-patterns.md)** | 1434 | 10 компонентов Linear-style с кодом |
 | **[typography.md](typography.md)** | 351 | Шрифты, шкала, пары, анти-паттерны |
 | **[color.md](color.md)** | 303 | Токены, палитры, контраст, dark mode |
+| **[layout.md](layout.md)** | 295 | Контейнеры, spacing-шкала, сетки, адаптивность |
 | **[anti-patterns.md](anti-patterns.md)** | 376 | 28 AI-slop паттернов с до/после |
 | **[components.md](components.md)** | 420 | Кнопки, формы, карточки, состояния |
 | **[motion.md](motion.md)** | 293 | Анимация, easing, accessibility |
 | **[content.md](content.md)** | 272 | Заголовки, копирайтинг, микрокопи |
-| **[code-style.md](code-style.md)** | 600+ | Качество кода, без GPT-slop, комментарии |
+| **[accessibility.md](accessibility.md)** | 269 | Семантика, клавиатура, фокус, ARIA, тест-протокол |
+| **[performance.md](performance.md)** | 210 | Бюджеты, шрифты, картинки, Core Web Vitals |
+| **[imagery.md](imagery.md)** | 226 | CSS/SVG-композиции, фото-арт-дирекшн, иконки, favicon/og |
+| **[code-style.md](code-style.md)** | 850 | Качество кода, без GPT-slop, комментарии |
 | **[checklist.md](checklist.md)** | 174 | Pre-ship QA |
 
 ---
 
 ## 📸 Скриншоты примеров
 
-Пять сайтов, построенных с применением этих скиллов — от тёплой типографики до холодного dark SaaS и сырого брутализма.
+Шесть сайтов, построенных с применением этих скиллов — от тёплой типографики до холодного dark SaaS, швейцарской сетки и сырого брутализма.
 
 ### Демонстрационные превью (стилевые композиции)
 
@@ -120,13 +124,14 @@
 
 ### Рабочие примеры (готовые single-file сайты)
 
-Три полноценных сайта в папке [`examples/`](examples/). Каждый — single HTML файл с встроенным CSS и минимальным JS. Открывается в любом браузере без сборки.
+Четыре полноценных сайта в папке [`examples/`](examples/). Каждый — single HTML файл с встроенным CSS и минимальным JS. Открывается в любом браузере без сборки.
 
 | # | Скриншот | Файл | Стиль | Применённые скиллы |
 |---|---|---|---|---|
 | 1 | ![Magazine](assets/screenshot-magazine.svg) | [`example-magazine.html`](examples/example-magazine.html) | **Editorial** (NYT Magazine) | `editorial-patterns.md` + `typography.md` + `color.md` |
 | 2 | ![SaaS](assets/screenshot-saas.svg) | [`example-saas.html`](examples/example-saas.html) | **Refined Minimal dark** (Linear) | `minimal-ui-patterns.md` + `product-ui-patterns.md` |
 | 3 | ![Brutalist](assets/screenshot-brutalist.svg) | [`example-brutalist.html`](examples/example-brutalist.html) | **Brutalist** (Working Format) | `brutalist-patterns.md` + `typography.md` |
+| 4 | ![Swiss](assets/screenshot-swiss.svg) | [`example-swiss.html`](examples/example-swiss.html) | **Swiss** (Müller-Brockmann) | `aesthetics.md` §3 + `layout.md` + `accessibility.md` |
 
 #### Пример 3: Литературный журнал *The Common Review* (Editorial)
 
@@ -181,13 +186,31 @@ Independent record label из Монреаля. Sub-стиль — Working Forma
 
 ---
 
+#### Пример 6: Выставка *Ordnung* в Haus der Form (Swiss)
+
+Музейная выставка швейцарского графдизайна 1950–1980. Sub-стиль — Müller-Brockmann / International Typographic.
+
+**Что применено из скиллов:**
+- ✅ **Ноль JavaScript** — чистые HTML + CSS (`performance.md` §"JavaScript — Ship None If You Can")
+- ✅ Один гротеск Archivo throughout + IBM Plex Mono для metadata (`aesthetics.md` §3, `typography.md`)
+- ✅ Hero меньше ожидаемого — `clamp(2.75rem, 6vw, 4.5rem)`, швейцарская сдержанность (`aesthetics.md` §3)
+- ✅ **Type as image**: гигантские «1950→1980» с tabular-nums как визуальный якорь (`typography.md` §Numerals)
+- ✅ White/pure black/один красный #D62828 — «Surface: white or black, nothing in between» (`aesthetics.md` §3)
+- ✅ Meta-column паттерн 200px + 1fr во всех секциях (`layout.md` §"The meta-column pattern")
+- ✅ Кнопок нет, hover у таблицы — инверсия: чёрный фон, белый текст, красный номер (`layout.md`, `components.md`)
+- ✅ Реальный каталог: Müller-Brockmann «Beethoven» 1955, Neue Grafik 1–46, Ruder «Typographie» 1967 (`content.md`)
+- ✅ Skip-link, semantic таблица с caption, `:focus-visible`, `prefers-reduced-motion` (`accessibility.md`)
+- ✅ Карта на CSS grid-artifact вместо стоковой карты (`imagery.md` §"The vocabulary")
+
+---
+
 ## 🚀 Быстрый старт
 
 ### 1. Клонировать
 
 ```bash
-git clone https://github.com/your-org/frontend-design-skill.git
-cd frontend-design-skill
+git clone https://github.com/AkyRayy/Frontend-Design-SKILLS-for-AI.git
+cd Frontend-Design-SKILLS-for-AI
 ```
 
 ### 2. Положить в контекст агента
@@ -196,7 +219,7 @@ cd frontend-design-skill
 
 | Платформа | Куда положить |
 |---|---|
-| **Claude Code / Cursor** | `.claude/skills/frontend-design/` или подключить как `@skill` |
+| **Claude Code / Cursor** | `.claude/skills/frontend-design/` — `SKILL.md` содержит Agent Skills frontmatter (`name` + `description`), так что скилл подхватывается автоматически |
 | **Continue** | `.continue/skills/frontend-design/` |
 | **Cline / Roo Code** | `.roo/skills/frontend-design/` |
 | **Custom agent** | Скопировать нужные `.md` файлы в system prompt |
@@ -295,6 +318,10 @@ cd frontend-design-skill
 
 **Никаких raw hex в компонентах.** Все цвета через токены.
 
+### Шаг 4½ — Задайте скелет страницы
+
+Откройте **[layout.md](layout.md)**. Контейнер (`1200–1280px`), spacing-шкала (`4/8/12/16/24/32/48/64/96/128`), асимметричные сплиты (`5/7`, `3/9` — не равные трети), мета-колонка, брейкпоинты `480/768/1024`. Сетка и отступы решаются до первой компоненты.
+
 ### Шаг 5 — Избегайте slop
 
 Откройте **[anti-patterns.md](anti-patterns.md)**. **28 конкретных паттернов**, которые нужно отвергнуть. Каждый с примером «до» и «после».
@@ -307,6 +334,7 @@ cd frontend-design-skill
 |---|---|
 | Кнопки, формы, навигация | [components.md](components.md) |
 | Product chrome (sidebar, command palette) | [product-ui-patterns.md](product-ui-patterns.md) |
+| Иконки, изображения, favicon/og | [imagery.md](imagery.md) |
 | Анимации | [motion.md](motion.md) |
 
 **Каждый компонент должен иметь 8 состояний:** default, hover, focus-visible, active, disabled, loading, empty, error. Без них дизайн ломается на границах.
@@ -327,6 +355,13 @@ cd frontend-design-skill
 Откройте **[code-style.md](code-style.md)**. Это скилл про код — без GPT-slop в комментариях, без раздутых функций, без `any`, без магических чисел.
 
 **Главное правило:** имена — это дизайн. Потратьте на имя больше времени, чем на саму строку кода.
+
+### Шаг 8½ — Доступность и скорость
+
+Откройте **[accessibility.md](accessibility.md)** и **[performance.md](performance.md)**.
+
+- **A11y:** семантика, клавиатурный проход, `:focus-visible`, ARIA-минимализм, контраст AA — 15-минутный тест-протокол перед шипом.
+- **Perf:** бюджеты (LCP < 2.5s, CLS < 0.1, ≤ 4 font-файла, ноль блокирующего JS). Страница на HTML+CSS без JS — норма, не подвиг.
 
 ### Шаг 9 — Прогоните чеклист
 
@@ -360,7 +395,8 @@ cd frontend-design-skill
 2. aesthetics.md
 3. typography.md
 4. color.md
-5. checklist.md
+5. layout.md
+6. checklist.md
 ```
 
 ### B2B SaaS (Linear / Stripe / Vercel)
@@ -370,8 +406,10 @@ cd frontend-design-skill
 2. minimal-ui-patterns.md   ← вместо aesthetics.md §1
 3. typography.md
 4. color.md
-5. product-ui-patterns.md   ← для sidebar, command palette и т.д.
-6. checklist.md
+5. layout.md
+6. product-ui-patterns.md   ← для sidebar, command palette и т.д.
+7. accessibility.md         ← интерактивный продукт поднимает планку a11y
+8. checklist.md
 ```
 
 ### Editorial (Pentagram / NYT Mag)
@@ -381,7 +419,8 @@ cd frontend-design-skill
 2. editorial-patterns.md    ← вместо aesthetics.md §2
 3. typography.md
 4. color.md
-5. checklist.md
+5. layout.md
+6. checklist.md
 ```
 
 ### Brutalist (Bandcamp / Working Format)
@@ -393,9 +432,21 @@ cd frontend-design-skill
 4. checklist.md
 ```
 
+### Продукт / интерактивное приложение
+
+```
+1. SKILL.md
+2. minimal-ui-patterns.md
+3. typography.md + color.md + layout.md
+4. product-ui-patterns.md   ← chrome: sidebar, ⌘K, list items, modals
+5. accessibility.md         ← фокус-трапы, ARIA, клавиатура
+6. performance.md           ← INP/CLS под нагрузкой
+7. checklist.md
+```
+
 ### Полная загрузка (глубокая работа)
 
-Все 14 файлов. Используется когда проект требует максимальной проработки.
+Все 18 файлов. Используется когда проект требует максимальной проработки.
 
 ---
 
