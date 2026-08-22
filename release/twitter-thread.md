@@ -1,6 +1,6 @@
 1/
 
-I wrote 2,757 lines of markdown this week.
+I curated 7,842 lines of markdown to fight AI slop.
 
 Not a product. Not a framework. A **skill file** for AI agents that build websites.
 
@@ -38,17 +38,20 @@ Not "use good typography." Instead: *Fraunces + Inter + JetBrains Mono. Hero at 
 
 4/
 
-It's modular. 10 files. Each loadable independently.
+It's modular. 18 files. Each loadable independently.
 
 ```
 SKILL.md          Identity, principles, process
 aesthetics.md     7 style directions
+*-patterns.md     22 sub-styles (Linear, NYT Mag, Bandcamp, ...)
 typography.md     Type system
 color.md          Token system
+layout.md         Grids, spacing, responsive
 anti-patterns.md  What to reject
 components.md     What to build
 motion.md         What to animate
 content.md        What to write
+a11y + perf       The floors most agents skip
 checklist.md      Pre-ship QA
 ```
 

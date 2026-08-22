@@ -1,4 +1,4 @@
-# Brutalist Patterns — Bandcamp, Working Format, Bloomberg BW ранний
+# Brutalist Patterns — Bandcamp, Working Format, early Bloomberg Businessweek
 
 > A deep-dive into brutalist and raw sub-styles. Read this when `aesthetics.md` §4 (Brutalist / Raw) is right for the project, but you need a specific reference direction. Each sub-style has concrete rules, typography, layouts, and references.
 
